@@ -1,15 +1,101 @@
-/**********************************
- * Design by: [your GitHub username]
- * Design name: [your design name]
- * Portfolio: [your published portfolio URL, when ready]
- * License: [choose a license]
- * Acknowledgments/Sources: [images, fonts, borrowed code, AI tool/date/help]
- **********************************/
-/* Starter CSS: replace these choices with your own design. */
-* { box-sizing: border-box; }
-body { margin: 0; background: #e7efe7; color: #20242a; font-family: system-ui, sans-serif; line-height: 1.6; }
-.page-wrapper { max-width: 60rem; margin: auto; padding: 1rem; background: #fff; }
-h1, h2, h3, h4 { line-height: 1.2; }
-a { color: #174c82; }
-a:focus-visible { outline: 3px solid #b54708; outline-offset: 3px; }
-/* Design the layout and all three sidebar menus yourself. */
+@import url('https://fonts.googleapis.com/css2?family=Press+Start+2P&family=Silkscreen:wght@400;700&display=swap');
+
+
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  background: black;
+  color: #f8b090;
+  font-family: system-ui, sans-serif;
+  line-height: 1.6;
+}
+
+.page-wrapper {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) 280px;
+  gap: 0 8px;
+  align-items: start;
+  margin: 2rem;
+  padding: 8px;
+  border-radius: 18px;
+}
+
+.sidebar {
+  grid-column: 2;
+  grid-row: 1 / span 100;
+  /* spans all rows */
+  position: sticky;
+  top: 0;
+}
+
+header,
+.intro,
+main {
+  grid-column: 1;
+}
+
+h1 {
+  color: #dedeff;
+  font-family: "Press Start 2P", system-ui;
+}
+
+h2 {
+  color: #dedeff;
+  font-family: "Press Start 2P", system-ui;
+}
+
+h3 {
+  font-family: "Press Start 2P", system-ui;
+}
+
+a {
+  color: #dedeff;
+  font-family: "Silkscreen", sans-serif;
+}
+
+div {
+  border: 2px solid #1515e2;
+  padding: 4px;
+  border-radius: 10px;
+}
+
+.preamble h3 {
+  color: #fdff00;
+}
+
+.explanation h3 {
+  color: #ea82e5;
+}
+
+.participation h3 {
+  color: #46bfee;
+}
+
+.requirements h3 {
+  color: #d03e19;
+}
+
+p {
+  border: 2px solid #1515e2;
+  border-radius: 4px;
+  margin: 4px;
+  font-family: "Silkscreen", sans-serif;
+}
+
+#design-selection {
+  border-radius: 4px;
+  margin: 4px;
+}
+
+#design-archives {
+  border-radius: 4px;
+  margin: 4px;
+}
+
+#zen-resources {
+  border-radius: 4px;
+  margin: 4px;
+}
